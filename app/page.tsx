@@ -96,32 +96,10 @@ export default function Home() {
 
     setIsSubmitting(true);
     setError("");
-
-    try {
-      const response = await fetch("/api/orders", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          productId: selectedProduct.id,
-          username: username.trim(),
-        }),
-      });
-      const result = await response.json();
-
-      if (!response.ok) {
-        throw new Error(result.error ?? "Pesanan gagal dibuat.");
-      }
-
-      setOrder(result as OrderResult);
-    } catch (submitError) {
-      setError(
-        submitError instanceof Error
-          ? submitError.message
-          : "Terjadi kesalahan. Coba lagi.",
-      );
-    } finally {
-      setIsSubmitting(false);
-    }
+    setError(
+      "Checkout belum tersedia di GitHub Pages karena backend database perlu hosting server.",
+    );
+    setIsSubmitting(false);
   }
 
   return (
@@ -174,7 +152,7 @@ export default function Home() {
 
       <section className="hero">
         <video className="hero-video" autoPlay muted loop playsInline aria-hidden="true">
-          <source src="/videos/hero.mp4" type="video/mp4" />
+          <source src="/aiminnation/videos/hero.mp4" type="video/mp4" />
         </video>
         <div className="hero-scene" aria-hidden="true" />
         <div className="hero-content">
