@@ -7,7 +7,7 @@ Toko rank Minecraft berbasis Next.js, Node.js (Route Handlers), Tailwind CSS, da
 1. Install dependency: `npm install`
 2. Buat database PostgreSQL, lalu jalankan `db/schema.sql`.
 3. Salin `.env.example` menjadi `.env.local` dan sesuaikan `DATABASE_URL`.
-4. Jalankan `npm run dev` dan buka `http://localhost:3000`.
+4. Jalankan `npm run dev` untuk pengembangan lokal atau buka versi publik di `https://luftzz.github.io/aiminnation/`.
 
 Checkout memvalidasi username dan harga produk di server, lalu menyimpan pesanan dengan status `pending_payment` melalui `POST /api/orders`. Kredensial PostgreSQL diperlukan agar pesanan dapat disimpan.
 Nama rank, harga, dan benefit di `lib/catalog.ts` adalah konten contoh; sesuaikan sebelum digunakan.
