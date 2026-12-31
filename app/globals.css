@@ -435,9 +435,9 @@ html.reveal-ready [data-reveal].is-visible { opacity: 1; translate: 0 0; }
   background: linear-gradient(180deg, #08110b58, transparent 55%, #08110b38);
   pointer-events: none;
 }
-.rank-visual-scout { background-image: url("/images/rank-scout.svg"); }
-.rank-visual-knight { background-image: url("/images/rank-knight.svg"); border-bottom-color: #bd9bea; }
-.rank-visual-legend { background-image: url("/images/rank-legend.svg"); border-bottom-color: #e5c56e; }
+.rank-visual-scout { background-image: url("/aiminnation/images/rank-scout.svg"); }
+.rank-visual-knight { background-image: url("/aiminnation/images/rank-knight.svg"); border-bottom-color: #bd9bea; }
+.rank-visual-legend { background-image: url("/aiminnation/images/rank-legend.svg"); border-bottom-color: #e5c56e; }
 .rank-visual .rank-card-top { position: absolute; z-index: 1; inset: 13px 13px auto; }
 .rank-visual .rank-number { color: #fff; text-shadow: 0 2px 4px #000; }
 .rank-visual .rank-badge { box-shadow: 0 2px 7px #0008; }
